@@ -1,0 +1,39 @@
+# ── Dependencies ───────────────────────────────────────────────
+node_modules/
+.pnp
+.pnp.js
+
+# ── Next.js ────────────────────────────────────────────────────
+.next/
+out/
+build/
+
+# ── Environment (NEVER commit — use .env.example as template) ──
+.env
+.env.local
+.env.*.local
+
+# ── Database ───────────────────────────────────────────────────
+*.sqlite
+*.sqlite-journal
+prisma/db.sqlite
+
+# ── Debug logs ─────────────────────────────────────────────────
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# ── OS / Editor ────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.pem
+.idea/
+.vscode/
+
+# ── Build artifacts ────────────────────────────────────────────
+tsconfig.tsbuildinfo
+next-env.d.ts
+
+# ── Deployment ─────────────────────────────────────────────────
+.vercel
